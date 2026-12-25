@@ -1,0 +1,8 @@
+Package: com.seercheatz.uidemo
+Name: SEER UI Demo
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: UI-only login and menu demo for your own test app.
+Maintainer: SEER
+Author: SEER
+Section: Tweaks
